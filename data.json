@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:56:33.901187Z",
+  "generated_at": "2027-01-02T03:45:50.929568Z",
   "rows": [
     {
       "country": "IN",
@@ -32,10 +32,10 @@
       "brand": "Unmapped",
       "budget": null,
       "delivery_rate": null,
-      "effective_spend": 2814875,
+      "effective_spend": 2815109,
       "cpm": 54,
       "freq": 0.0,
-      "impressions": 501852238,
+      "impressions": 501863214,
       "reach": 0,
       "ad_recall_lift": null,
       "risk": "Unknown"
@@ -318,10 +318,10 @@
       "brand": "BroCode",
       "budget": null,
       "delivery_rate": null,
-      "effective_spend": 105922,
-      "cpm": 318,
+      "effective_spend": 105990,
+      "cpm": 317,
       "freq": 0.0,
-      "impressions": 345175,
+      "impressions": 345616,
       "reach": 0,
       "ad_recall_lift": null,
       "risk": "Low"
@@ -331,10 +331,10 @@
       "brand": "BongaBonga",
       "budget": null,
       "delivery_rate": null,
-      "effective_spend": 529618,
+      "effective_spend": 529676,
       "cpm": 18,
       "freq": 0.0,
-      "impressions": 71877566,
+      "impressions": 71880335,
       "reach": 0,
       "ad_recall_lift": null,
       "risk": "Unknown"
@@ -435,10 +435,10 @@
       "brand": "BongaBonga",
       "budget": null,
       "delivery_rate": null,
-      "effective_spend": 33587,
+      "effective_spend": 33593,
       "cpm": 374,
       "freq": 0.0,
-      "impressions": 89785,
+      "impressions": 89806,
       "reach": 0,
       "ad_recall_lift": null,
       "risk": "High"
@@ -552,10 +552,10 @@
       "brand": "BroCode",
       "budget": null,
       "delivery_rate": null,
-      "effective_spend": 15929,
-      "cpm": 140,
+      "effective_spend": 16017,
+      "cpm": 139,
       "freq": 0.0,
-      "impressions": 113714,
+      "impressions": 114976,
       "reach": 0,
       "ad_recall_lift": null,
       "risk": "Low"
